@@ -1,0 +1,10 @@
+.local/
+node_modules/
+__pycache__/
+*.pyc
+*.gguf
+.env
+.env.*
+!.env.example
+*.wav
+*.flac
